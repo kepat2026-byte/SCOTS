@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daftar menu SCOTS - Sego Cokot Salma.">
+    <title>Daftar Menu | SCOTS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .menu-page-hero {
+            padding: 75px 0 55px;
+            text-align: center;
+            background: linear-gradient(135deg, #F5E8D5, #F2D5B8);
+        }
+
+        .menu-page-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.3rem, 5vw, 3.8rem);
+            color: #663D2C;
+            margin: 12px 0;
+        }
+
+        .menu-page-hero p {
+            color: #765746;
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .menu-page-content {
+            padding: 65px 0 85px;
+            background: #FFF9F1;
+        }
+
+        .menu-intro {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .menu-intro h2 {
+            font-family: 'Playfair Display', serif;
+            color: #663D2C;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .menu-intro p {
+            color: #806653;
+        }
+
+        .menu-category {
+            margin-bottom: 55px;
+        }
+
+        .category-heading {
+            margin-bottom: 22px;
+            border-left: 5px solid #B96545;
+            padding-left: 16px;
+        }
+
+        .category-heading h2 {
+            font-family: 'Playfair Display', serif;
+            color: #663D2C;
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .category-heading p {
+            color: #806653;
+            line-height: 1.6;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .menu-card {
+            background: #FFFFFF;
+            border-radius: 17px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(94, 57, 37, 0.09);
+            border: 1px solid #F0E2D2;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(94, 57, 37, 0.15);
+        }
+
+        .menu-photo {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            background: #F0E2D2;
+        }
+
+        .menu-photo img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .menu-card:hover .menu-photo img {
+            transform: scale(1.06);
+        }
+
+        .menu-card-info {
+            padding: 17px;
+        }
+
+        .menu-card-info h3 {
+            color: #663D2C;
+            font-size: 1rem;
+            line-height: 1.5;
+            min-height: 48px;
+            margin-bottom: 9px;
+        }
+
+        .menu-price {
+            display: inline-block;
+            color: #A64F31;
+            background: #FBE9D9;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .menu-note {
+            text-align: center;
+            background: #F5E8D5;
+            color: #76513C;
+            padding: 22px;
+            border-radius: 15px;
+            margin-top: 15px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 900px) {
+            .menu-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 17px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .menu-page-hero {
+                padding: 55px 18px 40px;
+            }
+
+            .menu-page-content {
+                padding: 45px 0 60px;
+            }
+
+            .menu-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 13px;
+            }
+
+            .menu-card {
+                border-radius: 13px;
+            }
+
+            .menu-card-info {
+                padding: 12px;
+            }
+
+            .menu-card-info h3 {
+                font-size: 0.88rem;
+                min-height: 43px;
+            }
+
+            .category-heading h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">SCOTS<span>.</span></a>
+
+            <nav class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="menu.html" class="active">Daftar Menu</a>
+                <a href="tentang.html">Tentang Kami</a>
+            </nav>
+
+            <a href="menu.html" class="nav-button">Lihat Menu</a>
+        </div>
+    </header>
+
+
+    <!-- HERO MENU -->
+    <section class="menu-page-hero">
+        <div class="container">
+            <span class="eyebrow">OUR DELICIOUS MENU</span>
+            <h1>Daftar Menu SCOTS</h1>
+            <p>
+                Pilih berbagai varian lauk favoritmu dan nikmati
+                Sego Cokot yang praktis, lezat, dan dibuat fresh setiap hari.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- DAFTAR MENU -->
+    <main class="menu-page-content">
+        <div class="container">
+
+            <div class="menu-intro">
+                <h2>Temukan Favoritmu!</h2>
+                <p>Berbagai pilihan lauk dengan harga yang ramah di kantong.</p>
+            </div>
+
+            <div id="allMenu"></div>
+
+            <div class="menu-note">
+                <strong>ALL VARIANT ONLY 5K!</strong><br>
+                Semua varian menu SCOTS tersedia dengan harga Rp5.000.
+                Yuk, pilih menu favoritmu!
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    SCOTS<span>.</span>
+                </a>
+                <p>Sego Cokot Salma — ALL VARIANT ONLY 5K.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Beranda</a>
+                <a href="menu.html">Daftar Menu</a>
+                <a href="tentang.html">Tentang Kami</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 SCOTS. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

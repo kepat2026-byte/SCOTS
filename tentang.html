@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | SCOTS</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .about-hero {
+            padding: 85px 0;
+            text-align: center;
+            background: linear-gradient(120deg, #F5DCC5, #EFC6A5, #DDA77E);
+        }
+
+        .about-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(38px, 5vw, 55px);
+            color: #653C27;
+            margin: 12px 0 15px;
+        }
+
+        .about-hero h1 span { color: #B96545; }
+
+        .about-hero p {
+            color: #715746;
+            max-width: 600px;
+            margin: auto;
+            font-size: 15px;
+        }
+
+        .about-intro {
+            padding: 90px 0;
+            background: #FFF8EF;
+        }
+
+        .about-intro-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .about-label {
+            color: #B96545;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .about-intro h2,
+        .about-values h2 {
+            font-family: 'Playfair Display', serif;
+            color: #653C27;
+            font-size: 38px;
+            line-height: 1.25;
+            margin: 15px 0 20px;
+        }
+
+        .about-intro p {
+            color: #765E4B;
+            font-size: 15px;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .about-visual {
+            width: 100%;
+            height: 380px;
+            border-radius: 35px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(56,37,28,0.15);
+            background: #F5DCC5;
+        }
+
+        .about-visual img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.4s ease;
+        }
+
+        .about-visual:hover img {
+            transform: scale(1.04);
+        }
+
+        .about-values {
+            padding: 85px 0;
+            text-align: center;
+            background: linear-gradient(120deg, #F5E8D5, #F1DFC9, #E9D2B8);
+        }
+
+        .about-values > .container > p {
+            color: #765E4B;
+            font-size: 14px;
+            margin-bottom: 38px;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            text-align: left;
+        }
+
+        .value-card {
+            padding: 30px 25px;
+            border-radius: 22px;
+            background: #FFF9F1;
+            border: 1px solid #E5C9AC;
+            transition: 0.3s;
+        }
+
+        .value-card:nth-child(2) { background: #F4E2CD; }
+        .value-card:nth-child(3) { background: #FBEBDD; }
+
+        .value-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(56,37,28,0.1);
+        }
+
+        .value-icon {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .value-card h3 {
+            color: #653C27;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .value-card p {
+            color: #765E4B;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .about-highlight {
+            padding: 75px 0;
+            background: linear-gradient(120deg, #CFA17E, #E3B995, #D5A47E);
+            text-align: center;
+        }
+
+        .about-highlight h2 {
+            font-family: 'Playfair Display', serif;
+            color: #653C27;
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .about-highlight p {
+            color: #624936;
+            margin-bottom: 25px;
+        }
+
+        @media (max-width: 650px) {
+            .about-hero { padding: 60px 20px; }
+
+            .about-intro,
+            .about-values { padding: 60px 0; }
+
+            .about-intro-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .about-intro h2,
+            .about-values h2 { font-size: 32px; }
+
+            .about-visual { height: 280px; }
+
+            .values-grid { grid-template-columns: 1fr; }
+
+            .about-highlight h2 { font-size: 30px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">SCOTS<span>.</span></a>
+
+            <nav class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="menu.html">Daftar Menu</a>
+                <a href="tentang.html" class="active">Tentang Kami</a>
+            </nav>
+
+            <a href="menu.html" class="nav-button">Lihat Menu</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="about-hero">
+            <span class="about-label">GET TO KNOW US</span>
+            <h1>Tentang <span>SCOTS</span></h1>
+            <p>
+                Kenali lebih dekat Sego Cokot Salma,
+                pilihan makanan praktis dengan beragam varian rasa.
+            </p>
+        </section>
+
+        <section class="about-intro">
+            <div class="container about-intro-content">
+
+                <div>
+                    <span class="about-label">WHO WE ARE</span>
+
+                    <h2>Lebih Dekat dengan Sego Cokot Salma</h2>
+
+                    <p>
+                        SCOTS merupakan singkatan dari Sego Cokot Salma,
+                        sebuah usaha makanan yang menghadirkan Sego Cokot
+                        dengan berbagai pilihan lauk.
+                    </p>
+
+                    <p>
+                        Kami menghadirkan pilihan makanan yang praktis
+                        untuk menemani aktivitas sehari-hari dengan
+                        harga yang terjangkau.
+                    </p>
+
+                    <p>
+                        Dengan 19 varian menu, pelanggan dapat memilih
+                        berbagai pilihan sesuai selera.
+                    </p>
+                </div>
+
+                <div class="about-visual">
+                    <img
+                        src="assets/Sego-Cokot.jpg"
+                        alt="Foto Sego Cokot Salma SCOTS"
+                        onerror="this.alt='Foto Sego Cokot belum ditemukan'"
+                    >
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about-values">
+            <div class="container">
+
+                <span class="about-label">WHY CHOOSE SCOTS?</span>
+
+                <h2>Ada Apa di SCOTS?</h2>
+
+                <p>
+                    Hal-hal yang membuat pengalaman menikmati SCOTS
+                    semakin menyenangkan.
+                </p>
+
+                <div class="values-grid">
+
+                    <article class="value-card">
+                        <div class="value-icon">♡</div>
+                        <h3>Fresh Every Day</h3>
+                        <p>
+                            Menu dibuat setiap hari untuk menghadirkan
+                            pilihan makanan yang fresh.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <div class="value-icon">✦</div>
+                        <h3>19 Pilihan Varian</h3>
+                        <p>
+                            Tersedia 19 varian menu dengan berbagai
+                            pilihan lauk yang bisa disesuaikan dengan selera.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <div class="value-icon">₊˚</div>
+                        <h3>Harga Terjangkau</h3>
+                        <p>
+                            Nikmati semua varian menu dengan harga
+                            yang sama, yaitu hanya Rp5.000.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="about-highlight">
+            <div class="container">
+                <h2>Satu Gigitan, Banyak Cerita.</h2>
+
+                <p>
+                    Temukan pilihan Sego Cokot favoritmu bersama SCOTS!
+                </p>
+
+                <a href="menu.html" class="btn-primary">
+                    Jelajahi Menu Kami
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    SCOTS<span>.</span>
+                </a>
+                <p>Sego Cokot Salma — ALL VARIANT ONLY 5K.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Beranda</a>
+                <a href="menu.html">Daftar Menu</a>
+                <a href="tentang.html">Tentang Kami</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 SCOTS. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
