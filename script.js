@@ -67,7 +67,7 @@ const fotoMenu = {
     "Kerang Lombok Ijo": "assets/Kerang-Lombok-Ijo.jpg",
     "Cumi Lombok Ijo": "assets/Cumi-Lombok-Ijo.jpg",
     "Cumi Balado": "assets/Cumi-Balado.jpg",
-    "Udang Lombok Ijo": "assets/Udang-Lombok-IJo.jpg",
+    "Udang Lombok Ijo": "assets/Udang-Lombok-Ijo.jpg",
     "Udang Balado": "assets/Udang-Balado.jpg",
 
     "Telur Puyuh Balado": "assets/Telur-Puyuh-Balado.jpg",
